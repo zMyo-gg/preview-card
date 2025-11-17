@@ -32,8 +32,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [GitHub Repository](https://github.com/yourusername/blog-preview-card)
-- Live Site URL: [Live Demo](https://your-live-site-url.com)
+- Solution URL: [https://github.com/zMyo-gg/preview-card](https://github.com/zMyo-gg/preview-card)
+- Live Site URL: [https://github.com/zMyo-gg](https://github.com/zMyo-gg)
 
 ## My process
 
@@ -44,7 +44,6 @@ Users should be able to:
 - Flexbox for layout and alignment
 - Mobile-first workflow
 - Responsive design with media queries
-- Google Fonts - Figtree typeface
 - CSS Box Shadow for depth effect
 
 ### What I learned
@@ -119,8 +118,6 @@ Creating layouts that work on both mobile (375px) and desktop (1440px) requires 
 
 - [MDN Web Docs - Flexbox Guide](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout) - Comprehensive reference for Flexbox
 - [CSS-Tricks - A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) - Visual guide with examples
-- [Box Shadow Generator](https://www.box-shadow.art/) - Interactive tool for creating shadow effects
-- [Google Fonts - Figtree](https://fonts.google.com/specimen/Figtree) - Premium typeface used in the project
 - [Frontend Mentor](https://www.frontendmentor.io/) - Platform providing professional design challenges
 
 ## Author
