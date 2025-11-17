@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'Figtree Italic';
+    src: url('./assets/fonts/Figtree-Italic-VariableFont_wght.ttf') format('truetype');
+    font-family: 'Figtree';
+    src: url('./assets/fonts/Figtree-VariableFont_wght.ttf') format('truetype');
+}
+
+body {
+    font-family: 'Figtree', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    background-color: hsl(47, 88%, 63%);
+    color: hsl(0, 0%, 42%);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.blog-card {
+    background-color: hsl(0, 0%, 100%);
+    border: 2px solid hsl(0, 0%, 7%);
+    border-radius: 20px;
+    padding: 24px;
+    max-width: 384px;
+    width: 100%;
+    box-shadow: 8px 8px 0 hsl(0, 0%, 7%);
+}
+
+.blog-image {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    margin-bottom: 24px;
+    display: block;
+}
+
+.badge {
+    background-color: hsl(47, 88%, 63%);
+    color: hsl(0, 0%, 7%);
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-weight: 800;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.published-date {
+    color: hsl(0, 0%, 7%);
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.blog-title {
+    color: hsl(0, 0%, 7%);
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 16px;
+    line-height: 1.2;
+}
+
+.blog-description {
+    color: hsl(0, 0%, 42%);
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 24px;
+    line-height: 1.6;
+}
+
+.author-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.author-image {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    flex-shrink: 0
+}
+
+.author-name {
+    color: hsl(0, 0%, 7%);
+    font-size: 14px;
+    font-weight: 800;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+    color: hsl(0, 0%, 42%);
+}
+
+.attribution a {
+    color: hsl(0, 0%, 7%);
+    text-decoration: none;
+}
+
+.attribution a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 375px) {
+    .blog-card {
+        padding: 20px;
+    }
+    .blog-title {
+        font-size: 20px;
+    }
+    body {
+        padding: 10px;
+    }
+}
